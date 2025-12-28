@@ -1,0 +1,13 @@
+class parent:
+    def func1(self):
+        print('this is function1')
+class child(parent): 
+    def func2(self):
+        print('this is function2')
+class child2(child): 
+    def func3(self):
+        print('this is function3')
+ob=child2()
+ob.func1()
+ob.func2()
+ob.func3()
